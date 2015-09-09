@@ -44,7 +44,7 @@ All the implementations accomplish the same task and are based on the same desig
 
 ```js
   globalBroadcaster.subscribe('myCustomEventTypeString', handler);
-  globalBroadcaster.publish('myCustomEventTypeString', paramsArray);
+  globalBroadcaster.publish('myCustomEventTypeString', param1, param2, ...);
   globalBroadcaster.unsubscribe('myCustomEventTypeString', handler);
 ```
 
