@@ -1,4 +1,4 @@
-Few examples on how to use Signals for custom event dispatching. [Check the documentation](http://millermedeiros.github.com/js-signals/docs/) for a a full reference of available methods and properties.
+Few examples on how to use Signals for custom event dispatching. [Check the documentation](http://millermedeiros.github.io/js-signals/docs/) for a a full reference of available methods and properties.
 
 
 ## Notes about node.js, AMD and browser ##
@@ -306,7 +306,7 @@ In some cases it might be useful to listen/dispatch to arbitrary event types, se
 
 For more examples check the unit tests located inside the [**dev/tests** folder](https://github.com/millermedeiros/js-signals/tree/master/dev/tests/).
 
-[Check the documentation](http://millermedeiros.github.com/js-signals/docs/) for a a full reference of available methods and properties.
+[Check the documentation](http://millermedeiros.github.io/js-signals/docs/) for a a full reference of available methods and properties.
 
 
 [[Back to Home|Home|]]
